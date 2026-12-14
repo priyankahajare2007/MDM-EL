@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CM25104</title>
+  <link rel="stylesheet" href="tailwind.min.css">
+</head>
+<body>
+    <header class="bg-black text-white p-4 text-center">
+        <h1 class="text-3xl font-bold">Snorlax Gym & Fitness Hub</h1>
+        <nav class="mt-3">
+            <a href="#home" class="mx-2">Home</a>
+            <a href="#programs" class="mx-2">Programs</a>
+            <a href="#trainers" class="mx-2">Trainers</a>
+            <a href="#membership" class="mx-2">Membership</a>
+            <a href="#contact" class="mx-2">Contact</a>
+        </nav>
+    </header>
+    <section id="home" class="bg-white p-6 text-center">
+        <h2 class="text-2xl font-bold">Welcome to Snorlax Gym & Fitness Hub</h2>
+        <p class="m-3">Stay Fit, Stay Healthy!</p>
+        <img src="fit3.jpg"
+        class="w-full md:w-4/5 h-60 mx-auto">
+    </section>
+    <section id="programs" class="p-5">
+        <h2 class="text-2xl font-bold text-center">Our Programs</h2>
+        <div class="flex flex-wrap justify-center">
+            <div class="bg-white p-4 m-3 w-64 text-center">
+                <img src="fit1.jpg"
+                class="w-full h-36">
+                <h3 class="font-bold mt-2">Weight Training</h3>
+                <p>Build strength and muscles.</p>
+            </div>
+            <div class="bg-white p-4 m-3 w-64 text-center">
+                <img src="fit2.jpg"
+                class="w-full h-36">
+                <h3 class="font-bold mt-2">Cardio</h3>
+                <p>Improve your stamina.</p>
+            </div>
+            <div class="bg-white p-4 m-3 w-64 text-center">
+                <img src="fit4.jpg"
+                class="w-full h-36">
+                <h3 class="font-bold mt-2">Yoga</h3>
+                <p>Improve flexibility.</p>
+            </div>
+        </div>
+    </section>
+    <section id="trainers" class="p-5">
+        <h2 class="text-2xl font-bold text-center">Our Trainers</h2>
+        <div class="flex flex-wrap justify-center">
+            <div class="bg-white p-4 m-3 w-64 text-center">
+                <img src="fit6.jpg"
+                class="w-full h-36">
+                <h3 class="font-bold mt-2">Rahul</h3>
+                <p>Fitness Trainer</p>
+            </div>
+            <div class="bg-white p-4 m-3 w-64 text-center">
+                <img src="fit7.jpg"
+                class="w-full h-36">
+                <h3 class="font-bold mt-2">Kate</h3>
+                <p>Yoga Trainer</p>
+            </div>
+        </div>
+    </section>
+    <section id="membership" class="p-5">
+        <h2 class="text-2xl font-bold text-center mb-4">Membership Enquiry</h2>
+        <form class="bg-white p-5 max-w-md mx-auto">
+            <input type="text" placeholder="Name" class="border p-2 w-full mb-3" required>
+            <input type="email" placeholder="Email" class="border p-2 w-full mb-3" required>
+            <input type="tel" placeholder="Phone Number" maxlength="10"
+            pattern="[0-9]{10}" title="Enter 10 digit number"
+            class="border p-2 w-full mb-3" required>
+            <select class="border p-2 w-full mb-3" required>
+                <option value="">Select Plan</option>
+                <option>Monthly</option>
+                <option>Quarterly</option>
+                <option>Yearly</option>
+            </select>
+            <textarea placeholder="Message" class="border p-2 w-full mb-3"></textarea>
+            <button class="bg-black text-white p-2 w-full">Submit</button>
+        </form>
+    </section>
+    <section id="contact" class="bg-white text-center p-5">
+        <h2 class="text-2xl font-bold">Contact Us</h2>
+        <p>Address: Haldwani, Uttarakhand</p>
+        <p>Phone: 9876543210</p>
+        <p>Email: snorlaxkudos.18@gmail.com</p>
+        <p>Timing: 4 AM - 12 PM</p>
+    </section>
+    <footer class="bg-black text-white text-center p-4">
+        <p>Snorlax Gym & Fitness Hub</p>
+        <p>Copyright 2026 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
